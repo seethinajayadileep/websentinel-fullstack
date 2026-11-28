@@ -1,0 +1,64 @@
+// WebSentinel database schema.
+// Default provider is SQLite so the project runs with zero setup.
+// To use PostgreSQL: change provider to "postgresql", set DATABASE_URL to a
+// postgres:// URL, then run `npx prisma db push` (see README "Switching to PostgreSQL").
+// Result payloads are stored as JSON text (String) so the schema works on both providers.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Scan {
+  id         String   @id @default(cuid())
+  url        String
+  finalUrl   String?
+  host       String
+  score      Int
+  band       String
+  resultJson String
+  monitorId  String?
+  createdAt  DateTime @default(now())
+
+  monitor Monitor? @relation(fields: [monitorId], references: [id], onDelete: SetNull)
+
+  @@index([host])
+  @@index([createdAt])
+}
+
+model Monitor {
+  id            String    @id @default(cuid())
+  url           String
+  host          String
+  intervalHours Int
+  email         String?
+  active        Boolean   @default(true)
+  lastScanId    String?
+  lastScore     Int?
+  lastBand      String?
+  lastCheckedAt DateTime?
+  nextRunAt     DateTime
+  createdAt     DateTime  @default(now())
+
+  scans  Scan[]
+  alerts Alert[]
+}
+
+model Alert {
+  id        String   @id @default(cuid())
+  monitorId String
+  scanId    String?
+  kind      String   // cert_change | dns_change | score_jump | band_change | scan_failed
+  message   String
+  detail    String   // JSON text
+  emailed   Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  monitor Monitor @relation(fields: [monitorId], references: [id], onDelete: Cascade)
+
+  @@index([monitorId])
+}

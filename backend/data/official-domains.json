@@ -1,0 +1,427 @@
+{
+  "_note": "STARTER DATA - verify every entry against the brand's official website / RBI / government notices before production use. Matching is on the registrable domain (eTLD+1) and its subdomains. Do NOT add shared hosting suffixes (e.g. blogspot.com, windows.net, googleusercontent.com, web.app) because attackers can host pages there.",
+  "_verified": false,
+  "_updated": "2026-11-15",
+  "restricted_registries": {
+    "_note": "Second-level zones where only vetted organisations can register. bank.in is operated for RBI-regulated banks (IDRBT); gov.in / nic.in for Indian government. Treated as an official-domain signal, not an absolute guarantee.",
+    "suffixes": [
+      "bank.in",
+      "gov.in",
+      "nic.in",
+      "gov",
+      "mil",
+      "fin.in"
+    ]
+  },
+  "brands": [
+    {
+      "brand": "State Bank of India",
+      "category": "bank",
+      "country": "IN",
+      "keywords": [
+        "sbi",
+        "state bank of india",
+        "onlinesbi",
+        "yono sbi",
+        "yono"
+      ],
+      "domains": [
+        "sbi.co.in",
+        "onlinesbi.sbi",
+        "sbi.bank.in",
+        "bank.sbi",
+        "onlinesbi.com",
+        "sbiyono.sbi",
+        "yonobusiness.sbi",
+        "retail.sbi.bank.in"
+      ]
+    },
+    {
+      "brand": "HDFC Bank",
+      "category": "bank",
+      "country": "IN",
+      "keywords": [
+        "hdfc bank",
+        "hdfc",
+        "netbanking hdfc"
+      ],
+      "domains": [
+        "hdfcbank.com",
+        "hdfc.bank.in",
+        "hdfcbank.bank.in",
+        "hdfc.com"
+      ]
+    },
+    {
+      "brand": "ICICI Bank",
+      "category": "bank",
+      "country": "IN",
+      "keywords": [
+        "icici bank",
+        "icici",
+        "imobile"
+      ],
+      "domains": [
+        "icicibank.com",
+        "icici.bank.in",
+        "icicibank.bank.in",
+        "icicidirect.com"
+      ]
+    },
+    {
+      "brand": "Axis Bank",
+      "category": "bank",
+      "country": "IN",
+      "keywords": [
+        "axis bank",
+        "axisbank"
+      ],
+      "domains": [
+        "axisbank.com",
+        "axis.bank.in",
+        "axisbank.bank.in",
+        "axisbank.co.in"
+      ]
+    },
+    {
+      "brand": "Kotak Mahindra Bank",
+      "category": "bank",
+      "country": "IN",
+      "keywords": [
+        "kotak",
+        "kotak mahindra",
+        "kotak 811"
+      ],
+      "domains": [
+        "kotak.com",
+        "kotak.bank.in",
+        "kotakbank.bank.in",
+        "kotaksecurities.com"
+      ]
+    },
+    {
+      "brand": "Punjab National Bank",
+      "category": "bank",
+      "country": "IN",
+      "keywords": [
+        "punjab national bank",
+        "pnb",
+        "pnb one"
+      ],
+      "domains": [
+        "pnbindia.in",
+        "pnb.bank.in",
+        "netpnb.com",
+        "pnbnet.in"
+      ]
+    },
+    {
+      "brand": "Paytm",
+      "category": "payments",
+      "country": "IN",
+      "keywords": [
+        "paytm"
+      ],
+      "domains": [
+        "paytm.com",
+        "paytm.in",
+        "paytmbank.com",
+        "paytmmoney.com"
+      ]
+    },
+    {
+      "brand": "PhonePe",
+      "category": "payments",
+      "country": "IN",
+      "keywords": [
+        "phonepe",
+        "phone pe"
+      ],
+      "domains": [
+        "phonepe.com"
+      ]
+    },
+    {
+      "brand": "Amazon",
+      "category": "ecommerce",
+      "country": "GLOBAL",
+      "keywords": [
+        "amazon",
+        "amazon pay",
+        "prime video"
+      ],
+      "domains": [
+        "amazon.in",
+        "amazon.com",
+        "amazon.co.uk",
+        "amazon.de",
+        "amazonpay.in",
+        "primevideo.com",
+        "aws.amazon.com",
+        "amazon.ae"
+      ]
+    },
+    {
+      "brand": "Flipkart",
+      "category": "ecommerce",
+      "country": "IN",
+      "keywords": [
+        "flipkart"
+      ],
+      "domains": [
+        "flipkart.com"
+      ]
+    },
+    {
+      "brand": "PayPal",
+      "category": "payments",
+      "country": "GLOBAL",
+      "keywords": [
+        "paypal"
+      ],
+      "domains": [
+        "paypal.com",
+        "paypal.me",
+        "paypalobjects.com"
+      ]
+    },
+    {
+      "brand": "Microsoft",
+      "category": "tech",
+      "country": "GLOBAL",
+      "keywords": [
+        "microsoft",
+        "office 365",
+        "microsoft 365",
+        "outlook",
+        "onedrive",
+        "hotmail",
+        "azure"
+      ],
+      "domains": [
+        "microsoft.com",
+        "live.com",
+        "microsoftonline.com",
+        "office.com",
+        "office365.com",
+        "outlook.com",
+        "bing.com",
+        "azure.com",
+        "onedrive.com",
+        "hotmail.com",
+        "msn.com",
+        "xbox.com",
+        "skype.com"
+      ]
+    },
+    {
+      "brand": "Google",
+      "category": "tech",
+      "country": "GLOBAL",
+      "keywords": [
+        "google",
+        "gmail",
+        "google account",
+        "youtube"
+      ],
+      "domains": [
+        "google.com",
+        "google.co.in",
+        "gmail.com",
+        "youtube.com",
+        "accounts.google.com",
+        "gstatic.com",
+        "android.com",
+        "googleblog.com"
+      ]
+    },
+    {
+      "brand": "Google Pay",
+      "category": "payments",
+      "country": "IN",
+      "keywords": [
+        "google pay",
+        "gpay",
+        "tez"
+      ],
+      "domains": [
+        "google.com",
+        "google.co.in",
+        "pay.google.com"
+      ]
+    },
+    {
+      "brand": "Apple",
+      "category": "tech",
+      "country": "GLOBAL",
+      "keywords": [
+        "apple",
+        "apple id",
+        "icloud",
+        "itunes"
+      ],
+      "domains": [
+        "apple.com",
+        "icloud.com",
+        "me.com",
+        "itunes.com"
+      ]
+    },
+    {
+      "brand": "Meta / Facebook",
+      "category": "social",
+      "country": "GLOBAL",
+      "keywords": [
+        "facebook",
+        "meta"
+      ],
+      "domains": [
+        "facebook.com",
+        "fb.com",
+        "meta.com",
+        "messenger.com",
+        "fb.me",
+        "facebookmail.com"
+      ]
+    },
+    {
+      "brand": "Instagram",
+      "category": "social",
+      "country": "GLOBAL",
+      "keywords": [
+        "instagram"
+      ],
+      "domains": [
+        "instagram.com"
+      ]
+    },
+    {
+      "brand": "WhatsApp",
+      "category": "social",
+      "country": "GLOBAL",
+      "keywords": [
+        "whatsapp"
+      ],
+      "domains": [
+        "whatsapp.com",
+        "whatsapp.net",
+        "wa.me"
+      ]
+    },
+    {
+      "brand": "Netflix",
+      "category": "media",
+      "country": "GLOBAL",
+      "keywords": [
+        "netflix"
+      ],
+      "domains": [
+        "netflix.com",
+        "nflxext.com"
+      ]
+    },
+    {
+      "brand": "LinkedIn",
+      "category": "social",
+      "country": "GLOBAL",
+      "keywords": [
+        "linkedin"
+      ],
+      "domains": [
+        "linkedin.com",
+        "lnkd.in"
+      ]
+    },
+    {
+      "brand": "Coinbase",
+      "category": "crypto",
+      "country": "GLOBAL",
+      "keywords": [
+        "coinbase"
+      ],
+      "domains": [
+        "coinbase.com"
+      ]
+    },
+    {
+      "brand": "Binance",
+      "category": "crypto",
+      "country": "GLOBAL",
+      "keywords": [
+        "binance"
+      ],
+      "domains": [
+        "binance.com"
+      ]
+    },
+    {
+      "brand": "IRCTC",
+      "category": "government",
+      "country": "IN",
+      "keywords": [
+        "irctc",
+        "indian railway"
+      ],
+      "domains": [
+        "irctc.co.in",
+        "indianrail.gov.in",
+        "indianrailways.gov.in"
+      ]
+    },
+    {
+      "brand": "Income Tax Department (India)",
+      "category": "government",
+      "country": "IN",
+      "keywords": [
+        "income tax",
+        "e-filing",
+        "income tax india",
+        "itr"
+      ],
+      "domains": [
+        "incometax.gov.in",
+        "incometaxindia.gov.in"
+      ]
+    },
+    {
+      "brand": "UIDAI (Aadhaar)",
+      "category": "government",
+      "country": "IN",
+      "keywords": [
+        "uidai",
+        "aadhaar",
+        "aadhar",
+        "myaadhaar"
+      ],
+      "domains": [
+        "uidai.gov.in"
+      ]
+    },
+    {
+      "brand": "EPFO",
+      "category": "government",
+      "country": "IN",
+      "keywords": [
+        "epfo",
+        "employees provident fund",
+        "epf",
+        "uan"
+      ],
+      "domains": [
+        "epfindia.gov.in",
+        "epfo.gov.in"
+      ]
+    },
+    {
+      "brand": "GitHub",
+      "category": "tech",
+      "country": "GLOBAL",
+      "keywords": [
+        "github"
+      ],
+      "domains": [
+        "github.com"
+      ]
+    }
+  ]
+}

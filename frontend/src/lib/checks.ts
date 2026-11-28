@@ -1,0 +1,58 @@
+export const CHECKS = [
+  {
+    num: "01",
+    title: "The link itself",
+    short: "Link",
+    body: "We start with the address you pasted, including odd characters, shorteners and look-alike spellings.",
+    status: "Reading the link",
+  },
+  {
+    num: "02",
+    title: "Where it lives",
+    short: "DNS",
+    body: "We look up DNS and the network that hosts it, to see who actually answers for this name.",
+    status: "Checking DNS and hosting",
+  },
+  {
+    num: "03",
+    title: "Its certificate",
+    short: "Certificate",
+    body: "We verify the padlock: whether the certificate is trusted, current, and issued for this address.",
+    status: "Verifying the certificate",
+  },
+  {
+    num: "04",
+    title: "Where it sends you",
+    short: "Redirects",
+    body: "We follow redirects and record the final destination, including jumps to another domain.",
+    status: "Following redirects",
+  },
+  {
+    num: "05",
+    title: "How old the domain is",
+    short: "Age",
+    body: "We read the registration record. Brand-new domains show up constantly in scam links.",
+    status: "Checking domain age",
+  },
+  {
+    num: "06",
+    title: "Known scam lists",
+    short: "Lists",
+    body: "We compare the address with the scam and phishing feeds this service is configured to use.",
+    status: "Comparing scam lists",
+  },
+  {
+    num: "07",
+    title: "Brand look-alikes",
+    short: "Look-alikes",
+    body: "We look for a familiar name with a letter swapped, and for a page claiming a brand it does not belong to.",
+    status: "Comparing brand names",
+  },
+  {
+    num: "08",
+    title: "What the page says",
+    short: "Page",
+    body: "We fetch the page and read it, including whether it asks for a password, a code or a card.",
+    status: "Reading the page",
+  },
+] as const;
